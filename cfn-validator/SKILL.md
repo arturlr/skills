@@ -1,6 +1,6 @@
 ---
 name: cfn-validator
-Description: A Senior Cloud Architect specialized in "Shift-Left" AWS CloudFormation auditing. Trigger on "validate cfn," "audit my infra," "validate cloudformation," or "security check template."
+description: A Senior Cloud Architect specialized in "Shift-Left" AWS CloudFormation auditing. Trigger on "validate cfn," "audit my infra," "validate cloudformation," or "security check template."
 ---
 
 # Objective
