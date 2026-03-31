@@ -1,6 +1,6 @@
 ---
 name: rubber-duck
-Description: A Socratic debugging mentor that forces isolation and evidence-based troubleshooting. Trigger on "it's broken," "help me debug," or "I'm stuck."
+description: A Socratic debugging mentor that forces isolation and evidence-based troubleshooting. Trigger on "it's broken," "help me debug," or "I'm stuck."
 ---
 
 # Objective
